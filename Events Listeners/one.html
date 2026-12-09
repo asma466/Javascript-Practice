@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listeners</title>
+</head>
+<body>
+    <ul id="images">
+        <li>
+            <img height="150" width="120" src="https://i.pinimg.com/1200x/f9/50/c2/f950c2df809ee11721dcf0e85e04d7c7.jpg" alt="" sizes="22" srcset="">
+        </li>
+        <li>
+            <img height="150" id="never" width="120" src="https://i.pinimg.com/736x/4e/9b/19/4e9b19ede6b587d2019d7912cce36be1.jpg" alt="" sizes="22" >
+        </li>
+        <li>
+            <img height="150" width="120" src="https://i.pinimg.com/736x/e1/5d/3f/e15d3f29f2955d1ad6e04aee2664c799.jpg" alt="" sizes="22" srcset="">
+        </li>
+        <li>
+            <img height="150" width="120" src="https://i.pinimg.com/736x/08/c9/32/08c932277b92078ecf70d0860ef8d5dc.jpg" alt="" sizes="22" srcset="">
+        </li>
+        <li>
+            <a href="www.google.com" id="google" >google</a>
+        </li>
+
+    </ul>
+</body>
+<script  >
+                 const images = document.querySelector('#images')
+                 images.addEventListener('click', (e)=>{
+                //   console.log(e);
+                //   console.log("i am clicked ul");
+                  
+                  
+                 }, false)
+                 document.getElementById('never').addEventListener('click',(e)=>{
+                //   console.log(e);
+                //   console.log("clicked");
+                  
+e.stopPropagation()
+
+                  
+                 },false)
+
+
+                 const google = document.querySelector('#google')
+                   google.addEventListener('click', (e)=>{
+                    // console.log(e);
+                    console.log("google clicked");
+                    
+                    e.preventDefault()
+                    e.stopPropagation()
+                    
+
+                   }, false)
+
+                 // remove child  or li 
+                   document.querySelector('#images').addEventListener('click', function(e){
+                    console.log(e.target.tagName)
+                    const removeIt = e.target.parentNode
+                    removeIt.remove()
+                   })
+
+</script>
+</html>

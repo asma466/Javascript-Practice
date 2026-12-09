@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f3ed">
+    <title>Color Studio | Background playground</title>
+    <link rel="stylesheet" href="index.css">
+    <script type="module" src="index.js"></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="color-changer.html" aria-label="Color Studio home">
+                <span class="brand-mark" aria-hidden="true">C</span>
+                <span>COLOR STUDIO</span>
+            </a>
+            <span class="topbar-note"><span class="status-dot" aria-hidden="true"></span> INTERACTIVE PLAYGROUND</span>
+        </header>
+
+        <main>
+            <section class="intro" aria-labelledby="page-title">
+                <p class="eyebrow">A LITTLE COLOR GOES A LONG WAY</p>
+                <h1 id="page-title">Change the<br><span>whole mood.</span></h1>
+                <p class="intro-copy">Choose a shade and watch the canvas shift. Your next favorite might be one click away.</p>
+            </section>
+
+            <section class="palette" aria-labelledby="palette-title">
+                <div class="palette-heading">
+                    <div>
+                        <p class="eyebrow">THE PALETTE</p>
+                        <h2 id="palette-title">Pick your color</h2>
+                    </div>
+                    <p class="palette-hint">SELECT A SWATCH <span aria-hidden="true">↘</span></p>
+                </div>
+
+                <div class="swatches" role="group" aria-label="Background colors">
+                    <button class="swatch" id="sage" type="button" data-color="#e8eee3" data-name="Sage" aria-label="Sage background" aria-pressed="false">
+                        <span class="swatch-color sage "  aria-hidden="true"></span>
+                        <span class="swatch-name">Sage</span>
+                        <span class="swatch-hex">#E8EEE3</span>
+                    </button>
+                    <button class="swatch" type="button" data-color="#e3edf2" data-name="Glacier" aria-label="Glacier background" aria-pressed="false">
+                        <span class="swatch-color glacier" id="glacier" aria-hidden="true"></span>
+                        <span class="swatch-name">Glacier</span>
+                        <span class="swatch-hex">#E3EDF2</span>
+                    </button>
+                    <button class="swatch" type="button" data-color="#f4e4df" data-name="Petal" aria-label="Petal background" aria-pressed="false">
+                        <span class="swatch-color petal " id="petal" aria-hidden="true"></span>
+                        <span class="swatch-name">Petal</span>
+                        <span class="swatch-hex">#F4E4DF</span>
+                    </button>
+                    <button class="swatch" type="button" data-color="#eee6f1" data-name="Lilac" aria-label="Lilac background" aria-pressed="false">
+                        <span class="swatch-color lilac" id="lilac" aria-hidden="true"></span>
+                        <span class="swatch-name">Lilac</span>
+                        <span class="swatch-hex">#EEE6F1</span>
+                    </button>
+                    <button class="swatch" type="button" data-color="#f2ebd8" data-name="Butter" aria-label="Butter background" aria-pressed="false">
+                        <span class="swatch-color butter " id="butter" aria-hidden="true"></span>
+                        <span class="swatch-name">Butter</span>
+                        <span class="swatch-hex">#F2EBD8</span>
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <span>MADE FOR A CHANGE OF SCENERY</span>
+            <p>NOW SHOWING <strong id="current-color" aria-live="polite">Warm white</strong></p>
+        </footer>
+    </div>
+</body>
+</html>

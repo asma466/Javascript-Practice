@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> setTimeout</title>
+</head>
+<body>
+       <h1>
+        Hello COders
+       </h1>
+       <button id="stop"></button>
+</body>
+<script>
+    console.log('asma');
+   const name= ()=>{
+    console.log("Hello Asma");
+    
+    };
+
+    const changeText = ()=>{
+        document.querySelector('h1').innerHTML = "React COder"
+    }
+        // document.querySelector('#stop').innerHTML= "React Coder"
+const clearText =   setTimeout(changeText, 5000);
+
+    clearTimeout(clearText)
+
+</script>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f1e8">
+    <title>Stilltime | Digital Clock</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="index.html" aria-label="Stilltime home">
+                <span class="brand-mark" aria-hidden="true">s.</span>
+                <span>STILLTIME</span>
+            </a>
+            <p class="preview-label"><span class="preview-indicator" aria-hidden="true"></span> STATIC PREVIEW</p>
+        </header>
+
+        <main>
+            <section class="clock-section" aria-labelledby="clock-title">
+                <div class="section-topline">
+                    <p class="eyebrow">THURSDAY <span aria-hidden="true">/</span> 22 OCTOBER 2026</p>
+                    <p class="eyebrow">LOCAL DISPLAY <span aria-hidden="true">·</span> 24H</p>
+                </div>
+
+                <div class="clock-face">
+                    <div class="clock-caption">
+                        <span class="caption-mark" aria-hidden="true"></span>
+                        <span>THE PRESENT MOMENT</span>
+                    </div>
+                    <div class="time-row">
+                        <time class="time" datetime="09:41"></time>
+                        <span class="seconds" aria-label="26 seconds"></span>
+                    </div>
+                    <div class="face-footer">
+                        <span>THURSDAY</span>
+                        <span class="face-rule" aria-hidden="true"></span>
+                        <span>OCT 22</span>
+                        <span class="face-index">01 — 24</span>
+                    </div>
+                    <span class="corner-mark" aria-hidden="true">ST / 01</span>
+                </div>
+
+                <div class="under-clock">
+                    <h1 id="clock-title">A little more present.</h1>
+                    <p>THURSDAY, OCTOBER 22</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <span>STILLTIME <span class="footer-dot" aria-hidden="true">·</span> 2026</span>
+            <span>TIME, WITHOUT THE NOISE</span>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f0e7">
+    <title>Odd Number | Guessing Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="index.html" aria-label="Odd Number home">
+                <span class="brand-mark" aria-hidden="true">?</span>
+                <span>ODD NUMBER</span>
+            </a>
+            <p class="topbar-note"><span class="status-dot" aria-hidden="true"></span> ONE NUMBER. YOUR INSTINCT.</p>
+        </header>
+
+        <main class="game-layout">
+            <section class="game-content" aria-labelledby="game-title">
+                <p class="eyebrow">A SMALL GAME OF DEDUCTION <span aria-hidden="true">/ 01</span></p>
+                <h1 id="game-title">Find the<br><span>odd one.</span></h1>
+                <p class="intro-copy">I’m thinking of a whole number between 1 and 100. Make a guess and follow the clues.</p>
+
+                <form id="guess-form" class="guess-form" novalidate>
+                    <label for="guess-input">Your guess <span>1—100</span></label>
+                    <div class="input-row">
+                        <input id="guess-input" name="guess" type="number" inputmode="numeric" min="1" max="100" step="1" placeholder="42" autocomplete="off" required aria-describedby="feedback">
+                        <button class="guess-button" type="submit">Guess <span aria-hidden="true">→</span></button>
+                    </div>
+                </form>
+
+                <p id="feedback" class="feedback" role="status" aria-live="polite">Enter a number to make your first guess.</p>
+                <button id="reset-button" class="reset-button" type="button"><span aria-hidden="true">↻</span> Start a new round</button>
+            </section>
+
+            <aside class="game-sidebar" aria-label="Round details">
+                <section class="number-board" aria-label="Target number range">
+                    <div class="board-topline"><span>THE HIDDEN NUMBER</span><span>01 / 100</span></div>
+                    <div class="number-orbit" aria-hidden="true"><span id="target-display">?</span></div>
+                    <div class="range-line"><span>01</span><span class="range-track" aria-hidden="true"><span></span></span><span>100</span></div>
+                    <div class="board-bottom"><span>GUESSES MADE</span><strong id="guess-count">00</strong></div>
+                </section>
+
+                <section class="history-section" aria-labelledby="history-title">
+                    <div class="history-heading">
+                        <h2 id="history-title">Your trail</h2>
+                        <span id="history-count">0</span>
+                    </div>
+                    <ol id="guess-history" class="guess-history" aria-label="Previous guesses"></ol>
+                    <p id="empty-history" class="empty-history">Your guesses will show up here.</p>
+                </section>
+            </aside>
+        </main>
+
+        <footer class="page-footer">
+            <span>THINK IT THROUGH <span aria-hidden="true">·</span> TAKE A GUESS</span>
+            <span>RANGE 01—100</span>
+        </footer>
+    </div>
+</body>
+</html>
